@@ -78,7 +78,7 @@ Here are some of the projects I'm most proud of, showcasing my skills in AI, bac
 - 📱 Fully responsive
 - ⚡ Blazing fast
 - 🎨 Custom design
-
+https://docs.google.com/presentation/d/1i3xr446BQnp8AnVUs0kTa2R6cz_ySqx5klFJPSrVRls/edit?usp=drivesdk
 ---
 
 #### Ubuntu Web Simulation
